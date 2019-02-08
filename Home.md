@@ -1,7 +1,7 @@
 # 日本語向けTEIガイドライン（作成中・試行版）
 ## 目次
 * 3分でわかるTEI（宮本）
-* [TEIの全貌について](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%B2%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)（永崎）
+* [TEIの全般的な解説](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC)（永崎）
 * ファイルの書誌情報⇒古典籍のところ？
 * よく使われるタグ
   * 　＋固有名詞マークアップ
