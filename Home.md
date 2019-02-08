@@ -26,6 +26,7 @@
   * 引用・参照文献
 * ツールの紹介（中村）
 * 事例の紹介
+  * [青空文庫でTEI](https://github.com/TEI-EAJ/aozora_tei/)
 
 ## TEI P5 ガイドライン目次	
 1. The TEI Infrastructure
