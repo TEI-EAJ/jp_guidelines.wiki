@@ -29,26 +29,26 @@
 * 事例の紹介
 	
 	
-1.  1 The TEI Infrastructure
-1.  2 The TEI Header
-1.  3 Elements Available in All TEI Documents
-1.  4 Default Text Structure
-1.  5 Characters, Glyphs, and Writing Modes
-1.  6 Verse
-1.  7 Performance Texts
-1.  8 Transcriptions of Speech
-1.  9 Dictionaries
-1. 10 Manuscript Description
-1. 11 Representation of Primary Sources
-1. 12 Critical Apparatus
-1. 13 Names, Dates, People, and Places
-1. 14 Tables, Formulæ, Graphics and Notated Music
-1. 15 Language Corpora
-1. 16 Linking, Segmentation, and Alignment
-1. 17 Simple Analytic Mechanisms
-1. 18 Feature Structures
-1. 19 Graphs, Networks, and Trees
-1. 20 Non-hierarchical Structures
-1. 21 Certainty, Precision, and Responsibility
-1. 22 Documentation Elements
-1. 23 Using the TEI
+1. The TEI Infrastructure
+1. The TEI Header
+1. Elements Available in All TEI Documents
+1. Default Text Structure
+1. Characters, Glyphs, and Writing Modes
+1. Verse
+1. Performance Texts
+1. Transcriptions of Speech
+1. Dictionaries
+1. Manuscript Description
+1. Representation of Primary Sources
+1. Critical Apparatus
+1. Names, Dates, People, and Places
+1. Tables, Formulæ, Graphics and Notated Music
+1. Language Corpora
+1. Linking, Segmentation, and Alignment
+1. Simple Analytic Mechanisms
+1. Feature Structures
+1. Graphs, Networks, and Trees
+1. Non-hierarchical Structures
+1. Certainty, Precision, and Responsibility
+1. Documentation Elements
+1. Using the TEI
