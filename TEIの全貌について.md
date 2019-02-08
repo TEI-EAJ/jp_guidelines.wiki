@@ -1,6 +1,3 @@
-デジタルテクストを人文学のために：
-Text Encoding Initiative の現在（書きかけ）
-
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/deed.ja
 永崎研宣
 
