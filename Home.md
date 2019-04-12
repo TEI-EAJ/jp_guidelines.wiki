@@ -2,6 +2,7 @@
 ## 目次
 * 3分でわかるTEI（宮本）
 * [TEIの全般的な解説](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC)（永崎）
+* [TEI準拠文書のごく基本的な構造と書き方](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E7%B0%A1%E5%8D%98%E3%81%AATEI%E6%96%87%E6%9B%B8%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E6%A7%8B%E9%80%A0)
 * ファイルの書誌情報⇒古典籍のところ？
 * よく使われるタグ
   * 　＋固有名詞マークアップ
