@@ -34,7 +34,7 @@ TEIヘッダ（&lt;teiHeader&gt;&lt;/teiHeader&gt;, 上の図では3～15行目�
 
 ### &lt;publicationStmt&gt;
 
-次に、刊行に関する情報を書く&lt;publicationStmt&gtエレメントを見てみましょう。
+次に、刊行に関する情報を書く&lt;publicationStmt&gt;エレメントを見てみましょう。
 
 ![](http://www.dhii.jp/nagasaki/teibase_7.PNG)
 
