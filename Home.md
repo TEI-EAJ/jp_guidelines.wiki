@@ -9,7 +9,7 @@
 * 用途に応じたマークアップ方法＋テンプレート
   * [青空文庫をマークアップ](https://github.com/TEI-EAJ/aozora_tei/wiki)
   * 漢文（返り点） （おかだ）
-  * [ルビ] （おかだ）
+  * [ルビ](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%AB%E3%83%93) （おかだ）
   * 古典籍の書誌情報 （おかだ）
   * 翻刻＋OCRやりっぱなし
   * [校訂テクスト](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E5%AD%A6%E8%A1%93%E7%B7%A8%E9%9B%86%E7%89%88)
