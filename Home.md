@@ -27,7 +27,7 @@
   * 引用・参照文献
   * IIIF画像とのリンク
   * [戯曲](戯曲)
-* [ツールの紹介](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E7%B4%B9%E4%BB%8B)（中村）
+* ツール [git](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E7%B4%B9%E4%BB%8B) [gdoc](https://docs.google.com/document/d/1yeQz5JUT5HdfIb2o7iKrZd97JZEhkskLldhsvKXaxTM/edit) （中村）
 * 日本語資料での事例の紹介
   * [青空文庫でTEI](https://github.com/TEI-EAJ/aozora_tei/)
 
