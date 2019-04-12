@@ -8,7 +8,7 @@ TEIに準拠した文書の基本的な構造についてご説明します。
 ![](http://www.dhii.jp/nagasaki/teibase_1.PNG)
 
 ## ヘッダの書き方
-TEIヘッダ（<teiHeader></teiHeader>, 上の図では3～15行目）の中には、
+TEIヘッダ（&lt;teiHeader&gt;&lt;/teiHeader&gt;, 上の図では3～15行目）の中には、
 * そのファイル自体の書誌情報（電子版作成情報を含む）
 * 元になった資料の書誌情報
 を記述します。
