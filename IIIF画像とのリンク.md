@@ -13,7 +13,8 @@ IIIF画像とのリンク方法について説明する。 なお、本マーク
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
 　　　<teiHeader>...</teiHeader>
 　　　<facsimile>
-　　　　　　<surfaceGrp facs="https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/102a847a-ea96-464a-84ba-cb714696bfbd/manifest">
+　　　　　　<surfaceGrp 
+　　　　　　　　　facs="https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/102a847a-ea96-464a-84ba-cb714696bfbd/manifest">
 　　　　　　...
 　　　　　　</surfaceGrp>
 　　　</facsimile>
@@ -27,7 +28,8 @@ IIIF画像とのリンク方法について説明する。 なお、本マーク
 ```
 <surfaceGrp ...>
 　　　<surface>
-　　　　　　<graphic url="https://iiif.dl.itc.u-tokyo.ac.jp/iiif/koshu/images/koshu.tif/full/8000,/0/default.jpg" n="https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/102a847a-ea96-464a-84ba-cb714696bfbd/canvas/p1"/>
+　　　　　　<graphic url="https://iiif.dl.itc.u-tokyo.ac.jp/iiif/koshu/images/koshu.tif/full/8000,/0/default.jpg" 
+　　　　　　　　　n="https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/102a847a-ea96-464a-84ba-cb714696bfbd/canvas/p1"/>
 　　　</surface>
 　　　<surface> ... </surface>
 </surfaceGrp>
