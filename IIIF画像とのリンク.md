@@ -20,7 +20,7 @@ IIIF画像とのリンク方法について説明する。 なお、本マーク
 </TEI>`
 
 # surface: 画像とカンバスIDの指定
-　surfaceGrp要素内にsurface要素を追加する。そのurl属性に画像のURLを指定し、n属性にカンバスIDを指定する。
+　surfaceGrp要素内にsurface要素、さらにその中にgraphic要素を追加する。そのurl属性に画像のURLを指定し、n属性にカンバスIDを指定する。
 
 `<surfaceGrp ...>
 <surface>
@@ -28,3 +28,12 @@ IIIF画像とのリンク方法について説明する。 なお、本マーク
 </surface>
 <surface> ... </surface>
 </surfaceGrp>`
+
+# zone: surface要素にある表面上の矩形範囲の定義
+　surface要素内にzone要素を追加する。そのxml:id属性にIDを与え、矩形の左下（lrx属性とlry属性）と右上（ulx属性とuly属性）の点を指定する。
+
+`<surface>
+<graphic  ... />
+<zone lrx="7613" lry="237" ulx="7568" uly="0" xml:id="zone_l0001_l_0001"/>
+<zone ... />
+</surface>`
