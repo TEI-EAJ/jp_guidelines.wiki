@@ -1,1 +1,1 @@
-IIIF画像とのリンク方法について説明する。 マークアップ例は[こちら](https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/102a847a-ea96-464a-84ba-cb714696bfbd.xml)
+IIIF画像とのリンク方法について説明する。 マークアップ例は[こちら](https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/102a847a-ea96-464a-84ba-cb714696bfbd.xml)。可視化例は[こちら](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/)。
