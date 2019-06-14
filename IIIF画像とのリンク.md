@@ -1,0 +1,1 @@
+IIIF画像とのリンク方法について説明する。 マークアップ例は[こちら](https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/102a847a-ea96-464a-84ba-cb714696bfbd.xml)
