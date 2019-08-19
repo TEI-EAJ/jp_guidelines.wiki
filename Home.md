@@ -5,7 +5,7 @@
 * [簡単なTEI文書の基本的構造](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E7%B0%A1%E5%8D%98%E3%81%AATEI%E6%96%87%E6%9B%B8%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E6%A7%8B%E9%80%A0)（永崎）
 * ファイルの書誌情報⇒古典籍のところ？
 * よく使われるタグ
-  * 　＋固有名詞マークアップ
+  * 　＋固有名詞マークアップ（中村＋小風）
 * 外字
 * 用途に応じたマークアップ方法＋テンプレート
   * [青空文庫をマークアップ](https://github.com/TEI-EAJ/aozora_tei/wiki)
