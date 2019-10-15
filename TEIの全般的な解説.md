@@ -1,7 +1,9 @@
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/deed.ja
 永崎研宣
 
+
 PDFは[こちら](http://repository.bungaku-report.com/htdocs/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=21&item_no=1&page_id=3&block_id=8)
+
 
 # デジタルテクストの特徴を活かすには？
 
