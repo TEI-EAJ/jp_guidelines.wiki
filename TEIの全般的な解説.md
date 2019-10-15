@@ -1,6 +1,8 @@
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/deed.ja
 永崎研宣
 
+PDFは[こちら](http://repository.bungaku-report.com/htdocs/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=21&item_no=1&page_id=3&block_id=8)
+
 # デジタルテクストの特徴を活かすには？
 
 　デジタルテクストがあればテクストの扱いがとても便利になる。どのように扱うべきかということはともかくとして、直接的にせよ、間接的にせよ、何らかの形で利便性が向上するということは誰もが認めることだろう。自分は紙しか見ない、活字しか読まない、という人であっても、そこで読んでいる文字がその価格でその手軽さで手元に届いていることがデジタルテクストの恩恵であるということはわかってくださることだろう。活字での組版を業務として行っているところはもはやごく限られており、ほとんどの人は、デジタル組版によってコンピュータが作成した字形が印字されたものを読んでいるのだから。
