@@ -29,7 +29,9 @@
   * [IIIF画像とのリンク](IIIF画像とのリンク)（中村）
   * [戯曲](戯曲)（中村）
   * [書簡・手紙](手紙)（中村）
-* [ツール](ツール)（中村）
+* ツール
+  * [ツール](ツール)（中村）
+  * [視覚化ツール(Visualization)](https://github.com/TEI-EAJ/aozora_tei/wiki#%E8%A6%96%E8%A6%9A%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB)
 * 日本語資料での事例の紹介
   * [青空文庫でTEI](https://github.com/TEI-EAJ/aozora_tei/)
 
