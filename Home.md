@@ -12,7 +12,7 @@
   * 漢文（返り点） （おかだ）
   * [ルビ](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%AB%E3%83%93) （おかだ）
   * 古典籍の書誌情報 （おかだ）
-  * 翻刻＋OCRやりっぱなし
+  * 翻刻＋OCR
   * [校訂テクスト](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E5%AD%A6%E8%A1%93%E7%B7%A8%E9%9B%86%E7%89%88)
   * 動画と台本の対応付け
   * 古辞書
