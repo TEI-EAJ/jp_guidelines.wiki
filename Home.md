@@ -3,7 +3,7 @@
 * 3分でわかるTEI（宮本）
 * [TEIの全般的な解説](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC)（永崎）
 * [簡単なTEI文書の基本的構造](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E7%B0%A1%E5%8D%98%E3%81%AATEI%E6%96%87%E6%9B%B8%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E6%A7%8B%E9%80%A0)（永崎）
-* ファイルの書誌情報⇒古典籍のところ？
+* ファイルの書誌情報⇒（[TEIガイドライン本体の日本語訳](https://www.dh.ku-orcas.kansai-u.ac.jp/?p=791)）
 * よく使われるタグ
   * 　＋固有名詞マークアップ（中村＋小風）
 * 外字
