@@ -1,6 +1,5 @@
 # 日本語向けTEIガイドライン（作成中・試行版）
 ## 目次
-* 3分でわかるTEI（宮本）
 * [TEIの全般的な解説](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC)（永崎）
 * [簡単なTEI文書の基本的構造](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E7%B0%A1%E5%8D%98%E3%81%AATEI%E6%96%87%E6%9B%B8%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E6%A7%8B%E9%80%A0)（永崎）
 * ファイルの書誌情報⇒（[TEIガイドライン本体の日本語訳](https://www.dh.ku-orcas.kansai-u.ac.jp/?p=791):関西大学東アジアDHポータル）
@@ -9,11 +8,21 @@
 * 外字
 * 用途に応じたマークアップ方法＋テンプレート
   * [青空文庫をマークアップ](https://github.com/TEI-EAJ/aozora_tei/wiki)
-  * 漢文（返り点） （おかだ）
   * [ルビ](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%AB%E3%83%93) （おかだ）
-  * 古典籍の書誌情報 （おかだ）
-  * 翻刻＋OCR
   * [校訂テクスト](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E5%AD%A6%E8%A1%93%E7%B7%A8%E9%9B%86%E7%89%88)
+* ツール
+  * [作成・編集ツール (Editing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E4%BD%9C%E6%88%90%E7%B7%A8%E9%9B%86%E3%83%84%E3%83%BC%E3%83%AB)（中村）
+  * [変換ツール (Converting)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%A4%89%E6%8F%9B%E3%83%84%E3%83%BC%E3%83%AB)（中村）
+  * [公開ツール (Publishing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%85%AC%E9%96%8B%E3%83%84%E3%83%BC%E3%83%AB)（中村）
+  *  [視覚化ツール(Visualization)](https://github.com/TEI-EAJ/aozora_tei/wiki#%E8%A6%96%E8%A6%9A%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB)
+* 日本語資料での事例の紹介
+  * [青空文庫でTEI](https://github.com/TEI-EAJ/aozora_tei/)
+
+## 執筆予定の項目
+  * 3分でわかるTEI（宮本）
+  * 漢文（返り点） （おかだ）
+  * 翻刻＋OCR
+  * 古典籍の書誌情報 （おかだ）
   * 動画と台本の対応付け
   * 古辞書
   * コーパス
@@ -29,13 +38,7 @@
   * [IIIF画像とのリンク](IIIF画像とのリンク)（中村）
   * [戯曲](戯曲)（中村）
   * [書簡・手紙](手紙)（中村）
-* ツール
-  * [作成・編集ツール (Editing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E4%BD%9C%E6%88%90%E7%B7%A8%E9%9B%86%E3%83%84%E3%83%BC%E3%83%AB)（中村）
-  * [変換ツール (Converting)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%A4%89%E6%8F%9B%E3%83%84%E3%83%BC%E3%83%AB)（中村）
-  * [公開ツール (Publishing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%85%AC%E9%96%8B%E3%83%84%E3%83%BC%E3%83%AB)（中村）
-  *  [視覚化ツール(Visualization)](https://github.com/TEI-EAJ/aozora_tei/wiki#%E8%A6%96%E8%A6%9A%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB)
-* 日本語資料での事例の紹介
-  * [青空文庫でTEI](https://github.com/TEI-EAJ/aozora_tei/)
+
 
 ## TEI P5 ガイドライン目次	
 1. The TEI Infrastructure
