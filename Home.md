@@ -10,6 +10,9 @@
   * [青空文庫をマークアップ](https://github.com/TEI-EAJ/aozora_tei/wiki)
   * [ルビ](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%AB%E3%83%93) （おかだ）
   * [校訂テクスト](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E5%AD%A6%E8%A1%93%E7%B7%A8%E9%9B%86%E7%89%88)
+  * [IIIF画像とのリンク](IIIF画像とのリンク)（中村）
+  * [戯曲](戯曲)（中村）
+  * [書簡・手紙](手紙)（中村）
 * ツール
   * [作成・編集ツール (Editing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E4%BD%9C%E6%88%90%E7%B7%A8%E9%9B%86%E3%83%84%E3%83%BC%E3%83%AB)（中村）
   * [変換ツール (Converting)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%A4%89%E6%8F%9B%E3%83%84%E3%83%BC%E3%83%AB)（中村）
@@ -35,9 +38,7 @@
   * 図絵
   * 短歌俳句／韻文詩
   * 引用・参照文献
-  * [IIIF画像とのリンク](IIIF画像とのリンク)（中村）
-  * [戯曲](戯曲)（中村）
-  * [書簡・手紙](手紙)（中村）
+
 
 
 ## TEI P5 ガイドライン目次	
