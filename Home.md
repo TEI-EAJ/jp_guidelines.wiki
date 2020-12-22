@@ -7,7 +7,7 @@
 * 用途に応じたマークアップ方法＋テンプレート
   * [青空文庫をマークアップ](https://github.com/TEI-EAJ/aozora_tei/wiki)
   * [ルビ](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%AB%E3%83%93) （おかだ）
-  * [返り点](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E6%BC%A2%E6%96%87%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%BF%94%E3%82%8A%E7%82%B9) （永崎）
+  * [漢文の返り点](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E6%BC%A2%E6%96%87%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%BF%94%E3%82%8A%E7%82%B9) （永崎）
   * [校訂テクスト](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E5%AD%A6%E8%A1%93%E7%B7%A8%E9%9B%86%E7%89%88)
   * [IIIF画像とのリンク](IIIF画像とのリンク)（中村）
   * [戯曲](戯曲)（中村）
@@ -22,7 +22,6 @@
 
 ## 執筆予定の項目
   * 3分でわかるTEI（宮本）
-  * 漢文（返り点） （おかだ）
   * 翻刻＋OCR
   * 古典籍の書誌情報 （おかだ）
   * 動画と台本の対応付け
