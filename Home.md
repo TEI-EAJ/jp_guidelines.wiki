@@ -1,4 +1,7 @@
 # 日本語向けTEIガイドライン（作成中・試行版）
+
+このガイドラインは、TEI (Text Encoding Initiative) 協会が策定・公開している人文学資料デジタル化のためのガイドライン、TEI P5ガイドラインに基づき、主に日本の資料をデジタル化するための日本語による解説です。国内各地で進められつつあるTEI準拠データ作成プロジェクトの成果を反映しつつ、これから取り組もうという方々に具体的な使い方についての情報を提供することを目的としています。
+
 ## 目次
 * [TEIの全般的な解説](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC)（永崎）
 * [簡単なTEI文書の基本的構造](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E7%B0%A1%E5%8D%98%E3%81%AATEI%E6%96%87%E6%9B%B8%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E6%A7%8B%E9%80%A0)（永崎）
