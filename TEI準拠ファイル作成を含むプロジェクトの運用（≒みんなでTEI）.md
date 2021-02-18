@@ -22,6 +22,23 @@
 付き合わせられるようにタグをつける」「単語ごとに品詞情報を付与したタグをつける」といった、
 **専門分野の資料としての利用を強く意識したマークアップ**、など、色々な段階にわけて考えることができます。
 
+実際にこのレベルを区別するための目安としては、図書館向けのガイドラインとして作成公開されている
+[Best Practices for TEI in Libraries](https://tei-c.org/extra/teiinlibraries/)があります。
+この最新バージョンである[バージョン4](https://tei-c.org/extra/teiinlibraries/4.0.0/bptl-driver.html)をみてみると、以下のように、タグ付けの深さに応じて4つの段階を用意しています。
+
+1. - [Element Recommendations for Level 1](https://tei-c.org/extra/teiinlibraries/4.0.0/bptl-driver.html#level-1-content)
+
+2. - [Level 2: Minimal Encoding](https://tei-c.org/extra/teiinlibraries/4.0.0/bptl-driver.html#level-2-content)
+
+3. - [Level 3: Simple Analysis](https://tei-c.org/extra/teiinlibraries/4.0.0/bptl-driver.html#level-3-content)
+
+4. - [Level 4: Basic Content Analysis](https://tei-c.org/extra/teiinlibraries/4.0.0/bptl-driver.html#level-4-content)
+
+5. - [Level 5: Scholarly Encoding Projects](https://tei-c.org/extra/teiinlibraries/4.0.0/bptl-driver.html#level-5-content)
+
+レベル1では単なるOCR、レベル2では最低限のタグ付け…という風になっています。これを手がかりにすると色々計画を立てやすくなるかもしれません。
+
+
 ### 1.2. 専門分野に応じたタグ
 
 一方、**専門分野に応じたタグ**という観点では、たとえば、コーパス言語学であれば、
