@@ -6,7 +6,7 @@
 * [TEIの全般的な解説](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC)（永崎）
 * [簡単なTEI文書の基本的構造](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E7%B0%A1%E5%8D%98%E3%81%AATEI%E6%96%87%E6%9B%B8%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E6%A7%8B%E9%80%A0)（永崎）
 * 電子ファイルとしての書誌情報の書き方の詳細
-  * ⇒[TEIガイドライン本体第二章の日本語訳](https://www.dh.ku-orcas.kansai-u.ac.jp/?p=791):関西大学東アジアDHポータル
+  * ⇒[TEIガイドライン本体第二章の日本語訳](https://www.dh.ku-orcas.kansai-u.ac.jp/?p=791):（関西大学東アジアDHポータルへ）
 * [日本語歴史的典籍に関する解説](https://github.com/TEI-EAJ/jpn_classical)
 * [TEI準拠ファイル作成を含むプロジェクトの運用](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E6%BA%96%E6%8B%A0%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E4%BD%9C%E6%88%90%E3%82%92%E5%90%AB%E3%82%80%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E9%81%8B%E7%94%A8%EF%BC%88%E2%89%92%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7TEI%EF%BC%89)
 * 外字
