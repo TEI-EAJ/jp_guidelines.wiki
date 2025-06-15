@@ -5,6 +5,7 @@
 ## 目次
 * [TEIの全般的な解説](https://github.com/TEI-EAJ/jp_guidelines/wiki/TEI%E3%81%AE%E5%85%A8%E8%88%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E8%AA%AC)（永崎）
 * [簡単なTEI文書の基本的構造](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E7%B0%A1%E5%8D%98%E3%81%AATEI%E6%96%87%E6%9B%B8%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E6%A7%8B%E9%80%A0)（永崎）
+  * ⇒詳細は[TEIガイドライン第四章日本語訳](https://dhportal.ac.jp/?p=978)を。
 * 電子ファイルとしての書誌情報の書き方の詳細
   * ⇒[TEIガイドライン本体第二章の日本語訳](https://www.dh.ku-orcas.kansai-u.ac.jp/?p=791):（関西大学東アジアDHポータルへ）
 * [日本語歴史的典籍に関する解説](https://github.com/TEI-EAJ/jpn_classical)
@@ -26,25 +27,6 @@
   *  [視覚化ツール(Visualization)](https://github.com/TEI-EAJ/aozora_tei/wiki#%E8%A6%96%E8%A6%9A%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB)
 * 日本語資料での事例の紹介
   * [青空文庫でTEI](https://github.com/TEI-EAJ/aozora_tei/)
-
-## 執筆予定の項目
-  * 3分でわかるTEI（宮本）
-  * 翻刻＋OCR
-  * 古典籍の書誌情報 （おかだ）
-  * 動画と台本の対応付け
-  * 古辞書
-  * コーパス
-  * 財務記録
-  * 土地台帳
-  * 系図・系譜？
-  * 金石文
-  * 目次⇒図書館マークアップも参照　
-  * 新聞記事（NewsMLもあるけれど）
-  * 図絵
-  * 短歌俳句／韻文詩
-  * 引用・参照文献
-* よく使われるタグ
-  * 　＋固有名詞マークアップ（中村＋小風）
 
 
 ## TEI P5 ガイドライン目次	
