@@ -21,9 +21,9 @@
   * [戯曲](戯曲)（中村）
   * [書簡・手紙](手紙)（中村）
 * ツール
-  * [作成・編集ツール (Editing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E4%BD%9C%E6%88%90%E7%B7%A8%E9%9B%86%E3%83%84%E3%83%BC%E3%83%AB)（中村）
+  * [作成・編集ツール (Editing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E4%BD%9C%E6%88%90%E7%B7%A8%E9%9B%86%E3%83%84%E3%83%BC%E3%83%AB)（中村, 永崎）
   * [変換ツール (Converting)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%A4%89%E6%8F%9B%E3%83%84%E3%83%BC%E3%83%AB)（中村）
-  * [公開ツール (Publishing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%85%AC%E9%96%8B%E3%83%84%E3%83%BC%E3%83%AB)（中村）
+  * [公開ツール (Publishing)](https://github.com/TEI-EAJ/jp_guidelines/wiki/%E3%83%84%E3%83%BC%E3%83%AB#%E5%85%AC%E9%96%8B%E3%83%84%E3%83%BC%E3%83%AB)（中村, 永崎）
   *  [視覚化ツール(Visualization)](https://github.com/TEI-EAJ/aozora_tei/wiki#%E8%A6%96%E8%A6%9A%E5%8C%96%E3%83%84%E3%83%BC%E3%83%AB)
 * 日本語資料での事例の紹介
   * [青空文庫でTEI](https://github.com/TEI-EAJ/aozora_tei/)
